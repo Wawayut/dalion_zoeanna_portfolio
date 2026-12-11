@@ -1,0 +1,39 @@
+{
+  "personalInfo": {
+    "name": "Zoe Anna E. Dalion",
+    "role": "BS Information Technology Student",
+    "tagline": "You're welcome in advance",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait-style profile image for Zoe Anna E. Dalion",
+    "cta": { "text": "View my projects", "link": "#projects" },
+    "siteTitle": "Zoe Dalion Portfolio",
+    "about": {
+      "intro": "A youngest daughter in the house, and the one who loves adventure and experiments.",
+      "background": "I am a Bachelor of Science in Information Technology student at Caraga State University, building my skills in web development and problem solving.",
+      "interests": ["Playing sports", "Reconnecting with nature", "Adventure and experiments"],
+      "goals": "Dreaming to be better in life and to achieve my goals."
+    }
+  },
+  "socialLinks": [
+    { "label": "GitHub", "url": "https://github.com/Wawayut" },
+    { "label": "Facebook", "url": "https://www.facebook.com/zoeanna.Dals" },
+    { "label": "Email", "url": "mailto:zoeannaecobendalion@gmail.com" }
+  ],
+  "skills": [
+    { "category": "Adaptability & Resilience", "items": ["Emotional Regulation", "Rapid Skill Acquisition", "Constructive Feedback Handling"] },
+    { "category": "Practical & Everyday Life", "items": ["Basic Home & Gear Maintenance", "Culinary Fundamentals", "Situational Awareness & First Aid"] },
+    { "category": "Cognitive & Problem-Solving", "items": ["First-Principles Thinking", "Structured Decision-Making", "Information Synthesis"] }
+  ],
+  "education": [
+    { "institution": "Caraga State University", "program": "Bachelor of Science in Information Technology", "period": "Undergraduate (ongoing)", "description": "Currently studying core IT subjects, including web development." },
+    { "institution": "Tungao National High School", "program": "Senior High School: General Academic Strand (GAS)", "period": "Senior High School", "description": "Completed the General Academic Strand." },
+    { "institution": "Tungao National High School", "program": "Junior High School", "period": "High School", "description": "Completed secondary education." },
+    { "institution": "Tungao Central Elementary School", "program": "Elementary Education", "period": "Elementary", "description": "Completed elementary education." },
+    { "institution": "Christ the King Academy", "program": "Nursery", "period": "Nursery", "description": "Early childhood education." }
+  ],
+  "projects": [
+    { "title": "JSON-Driven Portfolio Website", "description": "An IT 110 final project that loads profile, skills, education, and project content from JSON using fetch() and renders it dynamically.", "image": "images/project1.jpg", "imageAlt": "Portfolio website project preview", "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"], "link": "https://github.com/Wawayut/myportfolio" },
+    { "title": "Basic Web Page Class Exercise", "description": "A class exercise practicing semantic HTML structure and basic CSS styling.", "image": "images/project2.jpg", "imageAlt": "Basic web page exercise preview", "technologies": ["HTML5", "CSS3"], "link": "https://github.com/Wawayut" },
+    { "title": "JavaScript Practice Prototype", "description": "A small prototype practicing DOM manipulation and event handling in JavaScript.", "image": "images/project3.jpg", "imageAlt": "JavaScript practice prototype preview", "technologies": ["HTML5", "JavaScript"], "link": "https://github.com/Wawayut" }
+  ]
+}
